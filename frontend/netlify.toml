@@ -1,0 +1,10 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "frontend/.next"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://onrender.com"
+  status = 200
+  force = true
